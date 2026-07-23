@@ -1,0 +1,56 @@
+/*========================================
+    TICKETS
+========================================*/
+
+.ticket-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    align-items: start;
+}
+
+.ticket-card {
+    position: relative;
+    padding: 40px 35px;
+    text-align: center;
+}
+
+.ticket-card h3 {
+    color: var(--secondary);
+    margin-bottom: 15px;
+}
+
+.ticket-price {
+    font-size: 3.2rem;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.ticket-features {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.ticket-features li {
+    color: var(--text-light);
+}
+
+.featured {
+    border: 2px solid var(--primary);
+    box-shadow: 0 0 45px rgba(122, 92, 255, .35);
+}
+
+.popular-tag {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: var(--primary);
+    color: white;
+    font-size: .8rem;
+    font-weight: 700;
+    pointer-events: none;
+}

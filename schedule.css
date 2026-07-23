@@ -1,0 +1,121 @@
+/*========================================
+    SCHEDULE
+========================================*/
+
+.schedule {
+
+    background: var(--bg);
+
+}
+.schedule-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(330px, 1fr));
+
+    gap: 30px;
+
+}
+.day-title {
+
+    font-size: 2rem;
+
+    margin-bottom: 25px;
+
+    color: var(--primary);
+
+}
+.timeline {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+
+}
+.timeline-item {
+
+    display: flex;
+
+    gap: 20px;
+
+    align-items: flex-start;
+
+    position: relative;
+
+}
+.time {
+
+    min-width: 70px;
+
+    font-weight: 700;
+
+    color: var(--secondary);
+
+}
+.event {
+
+    flex: 1;
+
+}
+.event h4 {
+
+    margin-bottom: 6px;
+
+    font-size: 1.15rem;
+
+}
+.event p {
+
+    color: var(--text-light);
+
+    font-size: .95rem;
+
+}
+.timeline-item::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 79px;
+
+    top: 8px;
+
+    width: 10px;
+
+    height: 10px;
+
+    border-radius: 50%;
+
+    background: var(--primary);
+
+    box-shadow:
+
+        0 0 20px var(--primary);
+
+}
+.timeline-item::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 83px;
+
+    top: 22px;
+
+    width: 2px;
+
+    height: calc(100% + 18px);
+
+    background: rgba(255, 255, 255, .12);
+
+}
+.timeline-item:last-child::after {
+
+    display: none;
+
+}
